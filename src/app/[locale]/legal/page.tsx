@@ -33,8 +33,8 @@ export default async function LegalPage({ params }: PageProps<'/[locale]/legal'>
             : 'Product information, specifications and terms shown on this website are indicative and do not constitute a binding offer. Prices, quantities, grades, delivery and payment terms are confirmed in a written quotation or proforma invoice for each order.'}</p>
           <h2>{ar ? 'الملكية الفكرية' : 'Intellectual property'}</h2>
           <p>{ar
-            ? 'جميع النصوص والصور والشعارات على هذا الموقع مملوكة لساكو جلوبال أو لأصحابها المعنيين، ولا يجوز إعادة استخدامها دون إذن. شعارات الشركاء والعلامات التجارية مملوكة لأصحابها.'
-            : 'All text, images and logos on this website belong to SAACO Global or their respective owners and may not be reused without permission. Partner logos and trademarks are the property of their owners.'}</p>
+            ? 'جميع النصوص والصور والشعارات على هذا الموقع مملوكة لساكو إكزيم أو لأصحابها المعنيين، ولا يجوز إعادة استخدامها دون إذن. شعارات الشركاء والعلامات التجارية مملوكة لأصحابها.'
+            : 'All text, images and logos on this website belong to SAACO Exim or their respective owners and may not be reused without permission. Partner logos and trademarks are the property of their owners.'}</p>
           <h2>{ar ? 'الروابط الخارجية' : 'External links'}</h2>
           <p>{ar
             ? 'قد يحتوي هذا الموقع على روابط لمواقع خارجية (مثل واتساب وخرائط جوجل). لسنا مسؤولين عن محتوى تلك المواقع.'

@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
     },
     description: tr(site.description, locale),
     applicationName: site.name,
-    keywords: ['spice exporter India', 'Kerala spices', 'cardamom exporter', 'black pepper exporter', 'cinnamon', 'clove', 'coconut oil', 'honey', 'tea', 'coffee', 'SAACO Global', 'مصدر توابل', 'هيل', 'فلفل أسود'],
+    keywords: ['spice exporter India', 'Kerala spices', 'cardamom exporter', 'black pepper exporter', 'cinnamon', 'clove', 'coconut oil', 'honey', 'tea', 'coffee', 'SAACO Exim', 'مصدر توابل', 'هيل', 'فلفل أسود'],
     icons: { icon: '/favicon.png', apple: '/apple-touch-icon.png' },
     formatDetection: { telephone: false },
     other: {

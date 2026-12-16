@@ -133,7 +133,7 @@ export function CtaBand({ locale, title, body }: { locale: Locale; title?: strin
             <div className="flex flex-wrap gap-3 lg:flex-col">
               <ButtonLink href={href(locale, '/quote')}>{t.common.requestQuote} <ArrowRight className="flip-rtl size-4" /></ButtonLink>
               <ButtonLink href={waLink()} external variant="whatsapp"><WhatsAppIcon className="size-4" /> {t.common.whatsappUs}</ButtonLink>
-              <a href="/catalogue/saaco-global-catalogue.pdf" download className="inline-flex items-center justify-center gap-2 rounded-md border-2 border-white/60 px-5 py-3 text-sm font-bold uppercase tracking-wide hover:bg-white hover:text-navy-900">
+              <a href="/catalogue/saaco-exim-catalogue.pdf" download className="inline-flex items-center justify-center gap-2 rounded-md border-2 border-white/60 px-5 py-3 text-sm font-bold uppercase tracking-wide hover:bg-white hover:text-navy-900">
                 <Download className="size-4" aria-hidden /> {t.common.downloadCatalogue}
               </a>
             </div>

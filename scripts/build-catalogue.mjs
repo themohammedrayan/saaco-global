@@ -1,4 +1,4 @@
-// Generates public/catalogue/saaco-global-catalogue.pdf from src/content at build time.
+// Generates public/catalogue/saaco-exim-catalogue.pdf from src/content at build time.
 // Runs as `prebuild`. Content modules are TypeScript with type-only imports, loaded via
 // Node's built-in type stripping.
 import fs from 'node:fs'
@@ -189,7 +189,7 @@ for (const c of categories) {
   }
 }
 
-const out = path.join(root, 'public/catalogue/saaco-global-catalogue.pdf')
+const out = path.join(root, 'public/catalogue/saaco-exim-catalogue.pdf')
 fs.mkdirSync(path.dirname(out), { recursive: true })
 fs.writeFileSync(out, await doc.save())
 console.log(`catalogue: ${path.relative(root, out)} (${doc.getPageCount()} pages)`)

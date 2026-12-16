@@ -100,7 +100,7 @@ export default async function Home({ params }: PageProps<'/[locale]'>) {
             </ul>
             <div className="mt-9 flex flex-wrap gap-3">
               <ButtonLink href={href(locale, '/about')} variant="navy">{t.common.learnMore} <ArrowRight className="flip-rtl size-4" /></ButtonLink>
-              <a href="/catalogue/saaco-global-catalogue.pdf" download className="inline-flex items-center gap-2 rounded-md border-2 border-navy-800 px-5 py-3 text-sm font-bold uppercase tracking-wide text-navy-800 hover:bg-navy-800 hover:text-white">
+              <a href="/catalogue/saaco-exim-catalogue.pdf" download className="inline-flex items-center gap-2 rounded-md border-2 border-navy-800 px-5 py-3 text-sm font-bold uppercase tracking-wide text-navy-800 hover:bg-navy-800 hover:text-white">
                 <Download className="size-4" aria-hidden /> {t.common.downloadCatalogue}
               </a>
             </div>

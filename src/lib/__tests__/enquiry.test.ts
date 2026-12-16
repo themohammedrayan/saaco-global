@@ -63,7 +63,7 @@ describe('formatEnquiry', () => {
   })
   it('builds a mailto with subject including ref and company', () => {
     const url = mailtoUrl(base)
-    expect(url.startsWith('mailto:sales@saacoglobal.com?subject=')).toBe(true)
+    expect(url.startsWith('mailto:sales@saacoexim.com?subject=')).toBe(true)
     expect(decodeURIComponent(url)).toContain('Price quotation SG-261102-ABCD — Haddad Trading LLC')
   })
 })
