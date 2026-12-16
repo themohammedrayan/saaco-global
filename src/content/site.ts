@@ -6,23 +6,23 @@ import type { L } from '@/i18n/config'
  * that the business owner must confirm before launch (see README).
  */
 export const site = {
-  name: 'SAACO Global',
-  legalName: 'SAACO GLOBAL LLP',
-  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://saacoglobal.com').replace(/\/$/, ''),
+  name: 'SAACO Exim',
+  legalName: 'The SAACO Exim LLP',
+  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://saacoexim.com').replace(/\/$/, ''),
   foundedYear: 2010,
   tagline: {
     en: 'Premium spices & natural produce from Kerala, India — exported worldwide.',
     ar: 'توابل فاخرة ومنتجات طبيعية من كيرالا، الهند — نصدّرها إلى العالم.',
   } satisfies L,
   description: {
-    en: 'SAACO Global is a Kerala-based exporter of premium spices — cardamom, black pepper, cinnamon and clove — plus tea & coffee, honey, coconut oil, fresh produce, grains and natural cosmetics. Farm-direct sourcing, export-ready packaging and responsive service for importers worldwide.',
-    ar: 'ساكو جلوبال شركة تصدير مقرّها كيرالا، الهند، متخصصة في التوابل الفاخرة — الهيل والفلفل الأسود والقرفة والقرنفل — إضافةً إلى الشاي والقهوة والعسل وزيت جوز الهند والخضروات الطازجة والحبوب ومستحضرات التجميل الطبيعية. توريد مباشر من المزارع، وتغليف جاهز للتصدير، وخدمة سريعة للمستوردين حول العالم.',
+    en: 'SAACO Exim is a Kerala-based exporter of premium spices — cardamom, black pepper, cinnamon and clove — plus tea & coffee, honey, coconut oil, fresh produce, grains and natural cosmetics. Farm-direct sourcing, export-ready packaging and responsive service for importers worldwide.',
+    ar: 'ساكو إكزيم شركة تصدير مقرّها كيرالا، الهند، متخصصة في التوابل الفاخرة — الهيل والفلفل الأسود والقرفة والقرنفل — إضافةً إلى الشاي والقهوة والعسل وزيت جوز الهند والخضروات الطازجة والحبوب ومستحضرات التجميل الطبيعية. توريد مباشر من المزارع، وتغليف جاهز للتصدير، وخدمة سريعة للمستوردين حول العالم.',
   } satisfies L,
   contact: {
     phone: '+91 75920 30338',
     phoneE164: '+917592030338',
     whatsapp: '917592030338',
-    email: 'sales@saacoglobal.com',
+    email: 'sales@saacoexim.com',
     hours: { en: 'Mon–Sat, 9:00–18:00 IST', ar: 'الاثنين–السبت، 9:00–18:00 بتوقيت الهند' } satisfies L,
     responseTime: { en: 'We reply to every enquiry within 24 hours.', ar: 'نردّ على كل استفسار خلال 24 ساعة.' } satisfies L,
     timeZone: 'Asia/Kolkata',

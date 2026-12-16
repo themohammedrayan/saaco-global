@@ -1,6 +1,6 @@
-# SAACO Global — website
+# SAACO Exim — website
 
-Bilingual (English / Arabic) B2B export website for **SAACO Global**, Perinthalmanna, Kerala, India.
+Bilingual (English / Arabic) B2B export website for **SAACO Exim**, Perinthalmanna, Kerala, India.
 
 - **Stack:** Next.js 16 (App Router, static export) · TypeScript · Tailwind CSS 4 · lucide icons
 - **Design:** navy + gold brand system taken from the logo (`src/app/globals.css`), Archivo / Inter / Cairo (Arabic)
@@ -45,7 +45,7 @@ These are sensible defaults and **must be confirmed by the business**:
 7. **Certifications** (IEC, FSSAI, APEDA, Spices Board…). Add them to `site.certifications` only if held
 8. **Countries** (`content/site.ts → countries`) are shown as *markets served*; only India has an address. Add office addresses if you have them
 9. **Photos**: all imagery is reused from the old site (cropped, colour-matched). Replace with real warehouse, packing and product photos when available
-10. **Domain.** Set `NEXT_PUBLIC_SITE_URL` in Vercel once the custom domain is connected. It defaults to `https://saacoglobal.com`
+10. **Domain.** Set `NEXT_PUBLIC_SITE_URL` in Vercel once the custom domain is connected. It defaults to `https://saacoexim.com`
 
 ## Commands
 

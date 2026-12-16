@@ -77,7 +77,7 @@ const en = {
   },
   exportGuide: {
     eyebrow: 'Buyer’s guide',
-    title: 'Importing from SAACO Global',
+    title: 'Importing from SAACO Exim',
     body: 'Everything you need to know before placing an order — trade terms, documents, payment and shipping.',
     incoterms: 'Trade terms (Incoterms®)',
     incotermsNote: 'Quotations are usually prepared FOB or CIF from Cochin (Kochi), India.',
@@ -97,7 +97,7 @@ const en = {
   about: {
     eyebrow: 'About us',
     title: 'Your gateway to global markets',
-    body: 'SAACO Global connects the farms of Kerala with kitchens, shelves and businesses around the world.',
+    body: 'SAACO Exim connects the farms of Kerala with kitchens, shelves and businesses around the world.',
     mission: 'Our mission',
     missionBody:
       'To make premium, naturally grown produce from Kerala accessible to every market — with honest quality, careful packing and service that buyers can rely on.',
@@ -176,7 +176,7 @@ const en = {
   },
   v3: {
     slides: [
-      { kicker: 'Cosmetics · VIRAZ', title: 'Herbal beauty, naturally luxurious.', body: 'VIRAZ herbal soaps, creams, shampoos and hair oils, made in India by SAACO Global. Paraben-free formulas for distributors, retailers and private label.' },
+      { kicker: 'Cosmetics · VIRAZ', title: 'Herbal beauty, naturally luxurious.', body: 'VIRAZ herbal soaps, creams, shampoos and hair oils, made in India by SAACO Exim. Paraben-free formulas for distributors, retailers and private label.' },
       { kicker: 'Malabar Coast · Kerala · India', title: 'Premium spices. Reliable export.', body: 'Cardamom, black pepper, cinnamon, clove and turmeric sourced farm-direct, graded and packed for importers worldwide.' },
       { kicker: 'Tea & Coffee', title: 'From the Western Ghats to your shelves.', body: 'Loose-leaf tea, green and roasted coffee and ground blends for distributors, cafés and retail brands.' },
       { kicker: 'Honey & Coconut Oil', title: 'Natural goods, export-ready.', body: 'Natural honey and pure coconut oil in bulk or retail packs, under our partners’ brands or your own label.' },
@@ -187,9 +187,9 @@ const en = {
       { t: 'FOB & CIF quotes', b: 'Shipped from Cochin, India' },
       { t: 'Reply within 24h', b: 'WhatsApp & email' },
     ],
-    welcomeKicker: 'Welcome to SAACO Global',
+    welcomeKicker: 'Welcome to SAACO Exim',
     welcomeTitle: 'Your trading partner on the spice coast of India',
-    welcomeBody: 'The SAACO Global Trading Company connects the farms of Kerala with importers, wholesalers and brands across the Gulf, South Asia and beyond. We source premium spices, tea and coffee, honey, coconut oil, grains, fresh produce and natural cosmetics — cleaned, graded and packed to your specification, with documents and logistics handled by one team.',
+    welcomeBody: 'The SAACO Exim LLP connects the farms of Kerala with importers, wholesalers and brands across the Gulf, South Asia and beyond. We source premium spices, tea and coffee, honey, coconut oil, grains, fresh produce and natural cosmetics — cleaned, graded and packed to your specification, with documents and logistics handled by one team.',
     proof: [
       { t: 'Quality assurance', b: 'Lots selected for aroma, colour and moisture, with pre-shipment samples for your approval.' },
       { t: 'Export expertise', b: 'FOB / CIF quotations, export documentation and freight coordination from Cochin.' },
@@ -208,7 +208,7 @@ const en = {
       { t: 'Private label packing', b: 'Retail pouches, jars and cartons carrying your brand, with labels that follow your market’s rules.' },
       { t: 'Bulk & wholesale supply', b: '25–50 kg export sacks, drums and cartons for wholesalers, processors and food service.' },
     ],
-    whyKicker: 'Why SAACO Global',
+    whyKicker: 'Why SAACO Exim',
     whyTitle: 'Built for importers who need consistency',
     why: [
       { t: 'Premium sourcing', b: 'Direct relationships with growers across Kerala and South India for traceable, fresh lots.' },
@@ -317,7 +317,7 @@ const ar: Dict = {
   },
   exportGuide: {
     eyebrow: 'دليل المشتري',
-    title: 'الاستيراد من ساكو جلوبال',
+    title: 'الاستيراد من ساكو إكزيم',
     body: 'كل ما تحتاج معرفته قبل تقديم طلبك — شروط التجارة والوثائق والدفع والشحن.',
     incoterms: 'شروط التجارة (Incoterms®)',
     incotermsNote: 'تُعدّ عروض الأسعار عادةً بشرط FOB أو CIF من كوتشين (كوتشي)، الهند.',
@@ -337,7 +337,7 @@ const ar: Dict = {
   about: {
     eyebrow: 'من نحن',
     title: 'بوابتك إلى الأسواق العالمية',
-    body: 'تربط ساكو جلوبال مزارع كيرالا بالمطابخ والأرفف والشركات حول العالم.',
+    body: 'تربط ساكو إكزيم مزارع كيرالا بالمطابخ والأرفف والشركات حول العالم.',
     mission: 'رسالتنا',
     missionBody:
       'أن نجعل منتجات كيرالا الفاخرة المزروعة طبيعيًا في متناول كل سوق — بجودة صادقة، وتعبئة دقيقة، وخدمة يعتمد عليها المشترون.',
@@ -416,7 +416,7 @@ const ar: Dict = {
   },
   v3: {
     slides: [
-      { kicker: 'مستحضرات التجميل · VIRAZ', title: 'جمال عشبي بلمسة فاخرة.', body: 'صابون وكريمات وشامبو وزيوت شعر عشبية من VIRAZ، من إنتاج ساكو جلوبال في الهند. تركيبات خالية من البارابين للموزعين وتجار التجزئة والعلامات الخاصة.' },
+      { kicker: 'مستحضرات التجميل · VIRAZ', title: 'جمال عشبي بلمسة فاخرة.', body: 'صابون وكريمات وشامبو وزيوت شعر عشبية من VIRAZ، من إنتاج ساكو إكزيم في الهند. تركيبات خالية من البارابين للموزعين وتجار التجزئة والعلامات الخاصة.' },
       { kicker: 'ساحل مالابار · كيرالا · الهند', title: 'توابل فاخرة. تصدير موثوق.', body: 'هيل وفلفل أسود وقرفة وقرنفل وكركم بتوريد مباشر من المزارع، مفرزة ومعبّأة للمستوردين حول العالم.' },
       { kicker: 'الشاي والقهوة', title: 'من الغاتس الغربية إلى رفوفك.', body: 'شاي سائب وقهوة خضراء ومحمّصة وخلطات مطحونة للموزعين والمقاهي وعلامات التجزئة.' },
       { kicker: 'العسل وزيت جوز الهند', title: 'منتجات طبيعية جاهزة للتصدير.', body: 'عسل طبيعي وزيت جوز هند نقي بالجملة أو بعبوات التجزئة، بعلامات شركائنا أو بعلامتك الخاصة.' },
@@ -427,9 +427,9 @@ const ar: Dict = {
       { t: 'عروض FOB و CIF', b: 'الشحن من كوتشين، الهند' },
       { t: 'رد خلال 24 ساعة', b: 'واتساب والبريد الإلكتروني' },
     ],
-    welcomeKicker: 'مرحبًا بكم في ساكو جلوبال',
+    welcomeKicker: 'مرحبًا بكم في ساكو إكزيم',
     welcomeTitle: 'شريكك التجاري على ساحل التوابل في الهند',
-    welcomeBody: 'تربط شركة ساكو جلوبال التجارية مزارع كيرالا بالمستوردين وتجّار الجملة والعلامات التجارية في الخليج وجنوب آسيا وخارجها. نوفّر التوابل الفاخرة والشاي والقهوة والعسل وزيت جوز الهند والحبوب والمنتجات الطازجة ومستحضرات التجميل الطبيعية — منظّفة ومفرزة ومعبّأة وفق مواصفاتك، مع وثائق وخدمات لوجستية يتولاها فريق واحد.',
+    welcomeBody: 'تربط شركة ساكو إكزيم ذ.م.م مزارع كيرالا بالمستوردين وتجّار الجملة والعلامات التجارية في الخليج وجنوب آسيا وخارجها. نوفّر التوابل الفاخرة والشاي والقهوة والعسل وزيت جوز الهند والحبوب والمنتجات الطازجة ومستحضرات التجميل الطبيعية — منظّفة ومفرزة ومعبّأة وفق مواصفاتك، مع وثائق وخدمات لوجستية يتولاها فريق واحد.',
     proof: [
       { t: 'ضمان الجودة', b: 'دفعات مختارة حسب الرائحة واللون والرطوبة، مع عينات قبل الشحن لاعتمادك.' },
       { t: 'خبرة في التصدير', b: 'عروض FOB / CIF ووثائق التصدير وتنسيق الشحن من كوتشين.' },
@@ -448,7 +448,7 @@ const ar: Dict = {
       { t: 'التعبئة بعلامة خاصة', b: 'عبوات تجزئة وبرطمانات وكراتين تحمل علامتك، مع ملصقات تلتزم بقواعد سوقك.' },
       { t: 'توريد بالجملة', b: 'أكياس تصدير 25–50 كغ وبراميل وكراتين لتجّار الجملة والمصنّعين وقطاع الأغذية.' },
     ],
-    whyKicker: 'لماذا ساكو جلوبال',
+    whyKicker: 'لماذا ساكو إكزيم',
     whyTitle: 'مصمّمون للمستوردين الذين يحتاجون إلى الثبات',
     why: [
       { t: 'توريد فاخر', b: 'علاقات مباشرة مع المزارعين في كيرالا وجنوب الهند لدفعات طازجة قابلة للتتبّع.' },

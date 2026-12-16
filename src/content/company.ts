@@ -124,8 +124,8 @@ export const timeline: { year: string; title: L; body: L }[] = [
     year: '2026',
     title: { en: 'Your gateway to global markets', ar: 'بوابتك إلى الأسواق العالمية' },
     body: {
-      en: 'SAACO Global now brings seven product categories to importers worldwide — expanding our offering, refining our production and packaging, and making premium Kerala produce accessible to every market.',
-      ar: 'تقدّم ساكو جلوبال اليوم سبع فئات من المنتجات للمستوردين حول العالم — مع توسيع تشكيلتنا، وتطوير الإنتاج والتغليف، وإتاحة منتجات كيرالا الفاخرة لكل سوق.',
+      en: 'SAACO Exim now brings seven product categories to importers worldwide — expanding our offering, refining our production and packaging, and making premium Kerala produce accessible to every market.',
+      ar: 'تقدّم ساكو إكزيم اليوم سبع فئات من المنتجات للمستوردين حول العالم — مع توسيع تشكيلتنا، وتطوير الإنتاج والتغليف، وإتاحة منتجات كيرالا الفاخرة لكل سوق.',
     },
   },
 ]

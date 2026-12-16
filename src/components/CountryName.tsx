@@ -8,8 +8,8 @@ export function CountryName({ c, locale, className }: { c: Country; locale: Loca
   const name = tr(c.name, locale)
   if (!c.whatsapp) return <>{name}</>
   const greeting = locale === 'ar'
-    ? `مرحبًا ساكو جلوبال (${name})، أودّ الاستفسار عن منتجاتكم.`
-    : `Hello SAACO Global (${name}), I would like to enquire about your products.`
+    ? `مرحبًا ساكو إكزيم (${name})، أودّ الاستفسار عن منتجاتكم.`
+    : `Hello SAACO Exim (${name}), I would like to enquire about your products.`
   return (
     <a
       href={`https://wa.me/${c.whatsapp}?text=${encodeURIComponent(greeting)}`}

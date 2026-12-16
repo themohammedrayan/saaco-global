@@ -1,4 +1,4 @@
-// Generates public/catalogue/saaco-global-catalogue.pdf from src/content at build time.
+// Generates public/catalogue/saaco-exim-catalogue.pdf from src/content at build time.
 // Runs as `prebuild`. Content modules are TypeScript with type-only imports, loaded via
 // Node's built-in type stripping.
 import fs from 'node:fs'
@@ -44,7 +44,7 @@ async function jpg(rel, width = 1200) {
   const buf = await sharp(path.join(root, 'public', rel)).resize({ width, withoutEnlargement: true }).jpeg({ quality: 72 }).toBuffer()
   return doc.embedJpg(buf)
 }
-const logo = await doc.embedPng(fs.readFileSync(path.join(root, 'public/images/brand/saaco-global-logo.png')))
+const logo = await doc.embedPng(fs.readFileSync(path.join(root, 'public/images/brand/saaco-logo.png')))
 
 function wrap(text, font, size, maxW) {
   const words = safe(text).split(/\s+/)
@@ -189,7 +189,7 @@ for (const c of categories) {
   }
 }
 
-const out = path.join(root, 'public/catalogue/saaco-global-catalogue.pdf')
+const out = path.join(root, 'public/catalogue/saaco-exim-catalogue.pdf')
 fs.mkdirSync(path.dirname(out), { recursive: true })
 fs.writeFileSync(out, await doc.save())
 console.log(`catalogue: ${path.relative(root, out)} (${doc.getPageCount()} pages)`)

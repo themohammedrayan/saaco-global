@@ -34,11 +34,11 @@ export function Footer({ locale }: { locale: Locale }) {
       <Container className="grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <span className="inline-block rounded-lg bg-white px-4 py-3">
-            <Image src="/images/brand/saaco-global-logo.png" alt="SAACO Global — Precision. Quality. Trust" width={900} height={266} sizes="280px" className="h-20 w-auto" />
+            <Image src="/images/brand/saaco-logo.png" alt="The SAACO Exim LLP — Precision | Quality | Trust" width={1200} height={362} sizes="280px" className="h-20 w-auto" />
           </span>
           <p className="mt-6 max-w-sm leading-relaxed">{t.footer.about}</p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="/catalogue/saaco-global-catalogue.pdf" download className="inline-flex items-center gap-2 rounded-md bg-gold-500 px-4 py-2.5 text-xs font-bold uppercase tracking-wide text-navy-950 hover:bg-gold-400">
+            <a href="/catalogue/saaco-exim-catalogue.pdf" download className="inline-flex items-center gap-2 rounded-md bg-gold-500 px-4 py-2.5 text-xs font-bold uppercase tracking-wide text-navy-950 hover:bg-gold-400">
               <Download className="size-4" aria-hidden /> {t.common.downloadCatalogue}
             </a>
             <a href={waLink()} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md bg-[#25D366] px-4 py-2.5 text-xs font-bold uppercase tracking-wide text-white hover:bg-[#1eb956]">
